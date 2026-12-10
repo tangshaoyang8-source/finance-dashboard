@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-09 13:57 (北京时间)",
+  "updated_at": "2026-12-10 17:50 (北京时间)",
   "source_note": "天天基金历史净值接口，QDII 净值 T+1~T+2 更新",
   "funds": {
     "021778": {
-      "nav": 7.1911,
-      "date": "2026-12-07",
-      "change_pct": -1.6,
-      "prev_date": "2026-12-04",
-      "prev_change_pct": -2.59,
+      "nav": 7.2534,
+      "date": "2026-12-08",
+      "change_pct": 0.87,
+      "prev_date": "2026-12-07",
+      "prev_change_pct": -1.6,
       "ok": true
     }
   }
