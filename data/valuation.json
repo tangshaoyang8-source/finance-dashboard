@@ -1,128 +1,128 @@
 {
-  "updated_at": "2026-12-20 07:56 (北京时间)",
+  "updated_at": "2026-12-23 09:31 (北京时间)",
   "source_note": "PE 3/5/10年分位: worldperatio.com | VIX: CBOE 官方数据",
   "indicators": {
     "pe": {
-      "value": 25.63,
+      "value": 25.3,
       "windows": {
         "y1": {
           "mean": 31.55,
-          "sigma_dev": -3.33,
+          "sigma_dev": -3.51,
           "percentile": 0.0,
           "label": "Cheap"
         },
         "y2": {
           "mean": 32.84,
-          "sigma_dev": -4.87,
+          "sigma_dev": -5.09,
           "percentile": 0.0,
           "label": "Cheap"
         },
         "y3": {
           "mean": 32.56,
-          "sigma_dev": -4.33,
+          "sigma_dev": -4.53,
           "percentile": 0.0,
           "label": "Cheap"
         },
         "y4": {
           "mean": 31.61,
-          "sigma_dev": -2.99,
+          "sigma_dev": -3.16,
           "percentile": 0.1,
           "label": "Cheap"
         },
         "y5": {
           "mean": 30.4,
-          "sigma_dev": -1.58,
-          "percentile": 5.7,
+          "sigma_dev": -1.69,
+          "percentile": 4.6,
           "label": "Undervalued"
         },
         "y6": {
           "mean": 30.36,
-          "sigma_dev": -1.8,
-          "percentile": 3.6,
+          "sigma_dev": -1.92,
+          "percentile": 2.7,
           "label": "Undervalued"
         },
         "y7": {
           "mean": 29.89,
-          "sigma_dev": -1.43,
-          "percentile": 7.6,
+          "sigma_dev": -1.54,
+          "percentile": 6.2,
           "label": "Undervalued"
         },
         "y8": {
           "mean": 28.7,
-          "sigma_dev": -0.82,
-          "percentile": 20.6,
+          "sigma_dev": -0.9,
+          "percentile": 18.4,
           "label": "Fair"
         },
         "y9": {
           "mean": 28.12,
-          "sigma_dev": -0.66,
-          "percentile": 25.5,
+          "sigma_dev": -0.75,
+          "percentile": 22.7,
           "label": "Fair"
         },
         "y10": {
           "mean": 27.58,
-          "sigma_dev": -0.5,
-          "percentile": 30.9,
+          "sigma_dev": -0.58,
+          "percentile": 28.1,
           "label": "Fair"
         },
         "y11": {
           "mean": 26.83,
-          "sigma_dev": -0.3,
-          "percentile": 38.2,
+          "sigma_dev": -0.38,
+          "percentile": 35.2,
           "label": "Fair"
         },
         "y12": {
           "mean": 26.14,
-          "sigma_dev": -0.12,
-          "percentile": 45.2,
+          "sigma_dev": -0.2,
+          "percentile": 42.1,
           "label": "Fair"
         },
         "y13": {
           "mean": 25.32,
-          "sigma_dev": 0.07,
-          "percentile": 52.8,
+          "sigma_dev": -0.01,
+          "percentile": 49.6,
           "label": "Fair"
         },
         "y14": {
           "mean": 24.44,
-          "sigma_dev": 0.23,
-          "percentile": 59.1,
+          "sigma_dev": 0.17,
+          "percentile": 56.7,
           "label": "Fair"
         },
         "y15": {
           "mean": 23.75,
-          "sigma_dev": 0.34,
-          "percentile": 63.3,
+          "sigma_dev": 0.28,
+          "percentile": 61.0,
           "label": "Fair"
         },
         "y16": {
           "mean": 22.91,
-          "sigma_dev": 0.46,
-          "percentile": 67.7,
+          "sigma_dev": 0.41,
+          "percentile": 65.9,
           "label": "Fair"
         },
         "y17": {
           "mean": 22.35,
-          "sigma_dev": 0.55,
-          "percentile": 70.9,
+          "sigma_dev": 0.5,
+          "percentile": 69.1,
           "label": "Fair"
         },
         "y18": {
           "mean": 22.55,
-          "sigma_dev": 0.52,
-          "percentile": 69.8,
+          "sigma_dev": 0.46,
+          "percentile": 67.7,
           "label": "Fair"
         },
         "y19": {
           "mean": 22.41,
-          "sigma_dev": 0.56,
-          "percentile": 71.2,
+          "sigma_dev": 0.5,
+          "percentile": 69.1,
           "label": "Fair"
         },
         "y20": {
           "mean": 22.68,
-          "sigma_dev": 0.53,
-          "percentile": 70.2,
+          "sigma_dev": 0.47,
+          "percentile": 68.1,
           "label": "Fair"
         }
       },
