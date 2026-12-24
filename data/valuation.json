@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 09:31 (北京时间)",
+  "updated_at": "2026-12-24 09:38 (北京时间)",
   "source_note": "PE 3/5/10年分位: worldperatio.com | VIX: CBOE 官方数据",
   "indicators": {
     "pe": {
@@ -126,7 +126,8 @@
           "label": "Fair"
         }
       },
-      "ok": true
+      "ok": true,
+      "note": "本次抓取失败，沿用上次数据"
     },
     "vix": {
       "value": 24.56,
